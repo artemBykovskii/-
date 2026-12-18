@@ -103,7 +103,8 @@ int main(const int argc, char** argv) {
     printf("Bottom-right R:%d G:%d B:%d\n",
            bottom_right[2], bottom_right[1], bottom_right[0]);
 
-
+    delete[] top_row;
+    delete[] bottom_row;
     delete[] pixels;
 
     return 0;
